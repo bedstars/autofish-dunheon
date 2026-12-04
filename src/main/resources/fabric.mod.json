@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "autofish",
+  "version": "${version}",
+  "name": "XPlus Autofish",
+  "description": "Instant auto fishing that never misses a bite, a persistent recast that only waits 3 seconds, a fishing fortune HUD and a Sea Orb / Raw Cod statistics menu (3 minutes, 1 hour, 24 hours). Fully client side.",
+  "authors": [
+    "troyboy50",
+    "Wudji"
+  ],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "troy.autofish.Autofish"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": ">=26.1",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
